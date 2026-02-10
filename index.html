@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiligenceSquared Hero Section</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+        }
+        
+        /* Custom utility for the asterisk box */
+        .asterisk-box {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #1e40af;
+            color: white;
+            width: 0.7em;
+            height: 0.9em;
+            margin: 0 0.05em;
+            vertical-align: middle;
+            position: relative;
+            top: -0.05em;
+        }
+        
+        .asterisk-symbol {
+            font-size: 0.8em;
+            line-height: 1;
+            position: relative;
+            top: 0.05em;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between p-6 md:p-10 lg:p-12 overflow-hidden relative text-[#475569]">
+
+    <!-- Background/Right Image Area -->
+    <div class="absolute top-0 right-0 w-1/2 h-full z-0 pointer-events-none hidden md:block">
+        <div class="w-full h-full relative">
+            <img src="https://placehold.co/800x1000/1e40af/1e40af.png?text=+" 
+                 alt="Abstract Blue Grid" 
+                 class="absolute top-[8px] right-0 w-full h-[90%] object-cover opacity-90" 
+                 style="mask-image: linear-gradient(to bottom, black 90%, transparent 100%); -webkit-mask-image: linear-gradient(to bottom, black 90%, transparent 100%);">
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="flex w-full z-10 relative">
+        <!-- Logo Column -->
+        <div class="w-auto">
+            <h1 class="text-3xl md:text-4xl font-bold tracking-tighter leading-none flex items-baseline text-[#1e40af]">
+                DiligenceSquared<span class="asterisk-box"><span class="asterisk-symbol">²</span></span>
+            </h1>
+        </div>
+
+        <!-- Navigation Column -->
+        <nav class="ml-12 md:ml-24 lg:ml-32 pt-2">
+            <ul class="text-sm font-medium leading-tight space-y-1 text-[#475569]">
+                <li class="flex items-center -ml-3.5">
+                    <span class="w-3.5 text-center text-[#1e40af]">•</span>
+                    <span>About</span>
+                </li>
+                <li>Team</li>
+                <li>Methodology</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Section -->
+    <main class="flex-grow flex flex-col justify-center w-full max-w-[90rem] z-10 relative mt-12 md:mt-0">
+        <div class="w-full md:w-[50%] lg:w-[45%] flex flex-col gap-8">
+            <p class="text-xl md:text-3xl font-bold leading-tight tracking-tight text-[#1e40af]">
+                Investor-grade market intelligence delivered in days, not weeks.
+            </p>
+            <p class="text-lg md:text-xl font-medium leading-snug tracking-tight text-[#475569]">
+                DiligenceSquared provides AI-moderated expert interviews and automated synthesis at 5% of traditional cost. Founded by former Blackstone and BCG principals, we enable 48-hour deal validation for the $50B diligence market.
+            </p>
+            <div class="flex gap-4">
+                <button class="bg-[#1e40af] text-white px-6 py-3 rounded font-semibold text-sm hover:opacity-90 transition-opacity">Book a Demo</button>
+                <button class="border border-[#1e40af] text-[#1e40af] px-6 py-3 rounded font-semibold text-sm hover:bg-[#1e40af] hover:text-white transition-all">Start 48h Pilot</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="w-full flex flex-col md:flex-row justify-between items-end z-10 relative text-xs md:text-sm font-medium tracking-tight mt-12">
+        <!-- Left Footer Text -->
+        <div class="w-full md:w-1/3 mb-4 md:mb-0 text-[#475569]">
+            80% of the insight at 5% of the cost. Built for Private Equity.
+        </div>
+
+        <!-- Center Copyright -->
+        <div class="w-full md:w-1/3 text-left md:text-center mb-4 md:mb-0 text-[#475569]">
+            &copy; 2025 DiligenceSquared Inc.
+        </div>
+
+        <!-- Right Logo -->
+        <div class="w-full md:w-1/3 flex justify-start md:justify-end">
+            <div class="flex flex-col items-end leading-none">
+                <span class="font-bold text-lg tracking-tight text-[#1e40af]">DiligenceSquared</span>
+                <span class="text-[10px] text-[#475569] tracking-wide">Market Intelligence</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
